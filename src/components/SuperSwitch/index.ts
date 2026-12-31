@@ -1,4 +1,4 @@
-import SuperSwitch from "./SuperSwitch";
+import SuperSwitch from "./SuperSwitch.js";
 
-export { type SuperSwitchProps } from './SuperSwitch';
+export { type SuperSwitchProps } from './SuperSwitch.js';
 export default SuperSwitch;

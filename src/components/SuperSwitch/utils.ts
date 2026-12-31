@@ -1,4 +1,4 @@
-import type { OptionChild } from "./types";
+import type { OptionChild } from "./types.js";
 
 export const sortByPriority = (options: OptionChild[]) =>
   options.sort((a, b) => {
