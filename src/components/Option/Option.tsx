@@ -1,6 +1,6 @@
 import type { PropsWithChildren } from "react";
 
-import type { ConditionalOptionProps, DefaultOptionProps } from "./types";
+import type { ConditionalOptionProps, DefaultOptionProps } from "./types.js";
 
 export type OptionProps = DefaultOptionProps | ConditionalOptionProps;
 

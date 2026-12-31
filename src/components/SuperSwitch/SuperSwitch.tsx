@@ -1,11 +1,11 @@
 import { Children, useMemo } from "react";
 import type { ReactElement } from "react";
 
-import Option from "../Option";
-import { ERROR_MESSAGES } from "./constants";
-import type { OptionProps } from "../Option";
-import type { OptionChild } from "./types";
-import { sortByPriority } from "./utils";
+import { ERROR_MESSAGES } from "./constants.js";
+import type { OptionChild } from "./types.js";
+import { sortByPriority } from "./utils.js";
+import Option from "../Option/index.js";
+import type { OptionProps } from "../Option/index.js";
 
 export type SuperSwitchProps = {
   children: ReactElement<OptionProps> | ReactElement<OptionProps>[];
